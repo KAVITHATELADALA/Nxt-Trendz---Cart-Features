@@ -1,0 +1,45 @@
+/* Write your CSS here */
+.cart-summary-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-top: 24px;
+}
+
+.remove-all-button {
+  background-color: transparent;
+  color: #0b69ff;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.order-total-heading {
+  color: #616e7c;
+  font-size: 22px;
+  margin: 0;
+}
+
+.order-total-heading span {
+  color: #171f46;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.total-items {
+  color: #616e7c;
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  width: 220px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 16px;
+}
